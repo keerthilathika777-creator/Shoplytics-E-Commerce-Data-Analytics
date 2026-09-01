@@ -1,0 +1,2 @@
+ML[[:space:]]model/delivery_delay_model.pkl filter=lfs diff=lfs merge=lfs -text
+Data[[:space:]]set/raw/olist_geolocation_dataset.csv filter=lfs diff=lfs merge=lfs -text
