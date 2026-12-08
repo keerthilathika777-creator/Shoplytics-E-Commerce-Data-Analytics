@@ -1,4 +1,4 @@
-# E-Commerce Sales and Customer Analytics
+##Shoplytics – E-Commerce Data Analytics
 
 ## 1. Project Overview
 
